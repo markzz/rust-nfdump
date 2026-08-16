@@ -15,6 +15,6 @@ authors = ["Mark King <mark.king@markzz.com>"]
 byteorder = "1.5.0"
 bzip2 = "0.4.4"
 eui48 = "1.1.0"
-lz4_flex = "0.11.1"
+lz4_flex = "0.14.0"
 minilzo = "0.2.0"
 zstd = "0.13.0"
